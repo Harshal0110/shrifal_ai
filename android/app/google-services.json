@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "563452218301",
+    "project_id": "shrifalai",
+    "storage_bucket": "shrifalai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563452218301:android:0383b39b7c5cc9b2b060d4",
+        "android_client_info": {
+          "package_name": "com.yourname.shrifal_ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrQ_ePAnL1BsqJKwAqJF7dsIY2rmh9NLo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
